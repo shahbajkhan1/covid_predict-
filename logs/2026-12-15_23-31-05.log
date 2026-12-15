@@ -1,0 +1,3 @@
+[2026-12-15 23:31:07,111] 22 - INFO - Starting data ingestion process.
+[2026-12-15 23:31:07,116] 43 - ERROR - Error occurred while initiating data ingestion: [Errno 2] No such file or directory: 'notebooks\\data\\data.csv'
+[2026-12-15 23:31:07,117] 18 - ERROR - Error occurred in script: C:\Users\komal\OneDrive\Documents\covid_project\src\components\data_ingestion.py at line number: 25. Error message: [Errno 2] No such file or directory: 'notebooks\\data\\data.csv'
