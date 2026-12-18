@@ -1,0 +1,6 @@
+[2026-12-18 23:14:47,505] 161 - INFO - NumExpr defaulting to 12 threads.
+[2026-12-18 23:14:47,908] 70 - INFO - Read train and test data completed.
+[2026-12-18 23:14:47,909] 59 - INFO - Data transformation object created successfully.
+[2026-12-18 23:14:47,922] 83 - INFO - Applying preprocessing object on training and testing datasets.
+[2026-12-18 23:14:47,940] 17 - INFO - Object saved successfully at artifacts\preprocessor.pkl
+[2026-12-18 23:14:47,941] 96 - INFO - Preprocessor object saved successfully.

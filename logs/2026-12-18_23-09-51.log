@@ -1,0 +1,6 @@
+[2026-12-18 23:09:52,584] 161 - INFO - NumExpr defaulting to 12 threads.
+[2026-12-18 23:09:52,927] 68 - INFO - Read train and test data completed.
+[2026-12-18 23:09:52,927] 60 - ERROR - Error in get_data_transformer_object: OneHotEncoder.__init__() got an unexpected keyword argument 'sparse'
+[2026-12-18 23:09:52,927] 18 - ERROR - Error occurred in script: C:\Users\komal\OneDrive\Documents\covid_project\src\components\data_transformation.py at line number: 46. Error message: OneHotEncoder.__init__() got an unexpected keyword argument 'sparse'
+[2026-12-18 23:09:52,927] 102 - ERROR - Error in initiate_data_transformation: Error occurred in script: C:\Users\komal\OneDrive\Documents\covid_project\src\components\data_transformation.py at line number: 46. Error message: OneHotEncoder.__init__() got an unexpected keyword argument 'sparse'
+[2026-12-18 23:09:52,928] 18 - ERROR - Error occurred in script: C:\Users\komal\OneDrive\Documents\covid_project\src\components\data_transformation.py at line number: 70. Error message: Error occurred in script: C:\Users\komal\OneDrive\Documents\covid_project\src\components\data_transformation.py at line number: 46. Error message: OneHotEncoder.__init__() got an unexpected keyword argument 'sparse'
